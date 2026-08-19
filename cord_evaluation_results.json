@@ -1,0 +1,158 @@
+{
+  "dataset": "naver-clova-ix/cord-v2",
+  "split": "validation",
+  "sample_count": 2,
+  "timestamp": 1787097425.0700452,
+  "field_metrics": {
+    "Vendor Name": {
+      "eval": 0,
+      "correct": 0
+    },
+    "Total Amount": {
+      "eval": 2,
+      "correct": 1
+    },
+    "Subtotal": {
+      "eval": 0,
+      "correct": 0
+    },
+    "Tax": {
+      "eval": 0,
+      "correct": 0
+    },
+    "Line Item Count": {
+      "eval": 2,
+      "correct": 2
+    }
+  },
+  "per_sample_results": [
+    {
+      "sample_index": 0,
+      "expected": {
+        "vendor_name": null,
+        "total_amount": 45500.0,
+        "subtotal": null,
+        "tax": null,
+        "line_items": [
+          {
+            "description": "REAL GANACHE",
+            "quantity": 1.0,
+            "unit_price": null,
+            "total": 16500.0
+          },
+          {
+            "description": "EGG TART",
+            "quantity": 1.0,
+            "unit_price": null,
+            "total": 13000.0
+          },
+          {
+            "description": "PIZZA TOAST",
+            "quantity": 1.0,
+            "unit_price": null,
+            "total": 16000.0
+          }
+        ]
+      },
+      "extracted": {
+        "invoice_id": null,
+        "vendor_name": "TOTAL JAVA",
+        "vendor_address": null,
+        "vendor_phone": null,
+        "vendor_email": null,
+        "invoice_date": null,
+        "due_date": null,
+        "po_number": null,
+        "bill_to": null,
+        "ship_to": null,
+        "line_items": [
+          {
+            "description": "REAL GANACHE",
+            "quantity": 1.0,
+            "unit": null,
+            "unit_price": 16500.0,
+            "total": 16500.0
+          },
+          {
+            "description": "EGG TART",
+            "quantity": 1.0,
+            "unit": null,
+            "unit_price": 13000.0,
+            "total": 13000.0
+          },
+          {
+            "description": "PIZZA TOAST",
+            "quantity": 1.0,
+            "unit": null,
+            "unit_price": 16000.0,
+            "total": 16000.0
+          }
+        ],
+        "subtotal": 45500.0,
+        "tax": null,
+        "discount": null,
+        "total_amount": 45500.0,
+        "currency": "CASH",
+        "payment_terms": null,
+        "notes": null
+      },
+      "error": null,
+      "fields": {
+        "total_amount": "PASS",
+        "line_item_count": "PASS"
+      },
+      "invoice_id": "INV-96A8DE10"
+    },
+    {
+      "sample_index": 1,
+      "expected": {
+        "vendor_name": null,
+        "total_amount": 23.0,
+        "subtotal": null,
+        "tax": null,
+        "line_items": [
+          {
+            "description": "Kopi Susu Kolonel",
+            "quantity": 1.0,
+            "unit_price": null,
+            "total": 23.0
+          }
+        ]
+      },
+      "extracted": {
+        "invoice_id": "404",
+        "vendor_name": "Eating & Drinking",
+        "vendor_address": null,
+        "vendor_phone": null,
+        "vendor_email": null,
+        "invoice_date": null,
+        "due_date": null,
+        "po_number": null,
+        "bill_to": null,
+        "ship_to": null,
+        "line_items": [
+          {
+            "description": "Kopi Susu Kolonel",
+            "quantity": 1.0,
+            "unit": null,
+            "unit_price": 23000.0,
+            "total": 23000.0
+          }
+        ],
+        "subtotal": 23000.0,
+        "tax": null,
+        "discount": null,
+        "total_amount": 23000.0,
+        "currency": "IDR",
+        "payment_terms": null,
+        "notes": null
+      },
+      "error": null,
+      "fields": {
+        "total_amount": "FAIL",
+        "line_item_count": "PASS"
+      },
+      "invoice_id": "INV-AF424A06"
+    }
+  ]
+}
